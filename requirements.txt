@@ -1,0 +1,3 @@
+# Optional — enables drag-and-drop in the GUI.
+# The GUI falls back to file-picker buttons if this is not installed.
+tkinterdnd2>=0.4.2
