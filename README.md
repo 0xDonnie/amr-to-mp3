@@ -1,5 +1,7 @@
 # amr-to-mp3
 
+**English** · [Italiano](README.it.md)
+
 Fast AMR → MP3 converter. Pure Python wrapper around `ffmpeg` with parallel batch processing — available both as a CLI and a drag-and-drop GUI. MP3s are written next to each source file.
 
 ## Requirements
